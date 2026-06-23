@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(certbot --version)",
+      "Bash(certbot certificates *)",
+      "Bash(certbot *)",
+      "Bash(nginx -t)",
+      "Bash(systemctl reload *)",
+      "Bash(php /var/www/zmstrophies/artisan config:clear)",
+      "Bash(php /var/www/zmstrophies/artisan cache:clear)",
+      "Bash(npm run *)",
+      "Bash(php artisan *)",
+      "Bash(chown www-data:www-data /var/www/zmstrophies/storage/app/public/catalogues/*.pdf)",
+      "Bash(chmod 644 /var/www/zmstrophies/storage/app/public/catalogues/*.pdf)",
+      "Bash(curl -s https://zmstrophies.com.au/sitemap.xml)",
+      "Bash(curl -s https://zmstrophies.com.au)",
+      "Bash(curl -s http://localhost/)",
+      "Bash(curl -s --resolve zmstrophies.com.au:443:127.0.0.1 https://zmstrophies.com.au/)",
+      "Bash(curl -sk --resolve zmstrophies.com.au:443:127.0.0.1 https://zmstrophies.com.au/)",
+      "Bash(curl -sk --resolve zmstrophies.com.au:443:127.0.0.1 https://zmstrophies.com.au/our-catalogues/main-catalogue -o /dev/null -w \"%{http_code}\")",
+      "Bash(gh auth *)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
